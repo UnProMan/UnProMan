@@ -28,7 +28,7 @@
   * 정보기술 직종 3위 (동메달)
 * **2023~2024 공군 정보체계관리단 전역**
 * **Mobile AI 2025 Challenge**
-  * 공동 저자 - [*Quantized Image Super-Resolution on Mobile Npus, Mobile AI 2025 Challenge: Report*](https://openaccess.thecvf.com/content/CVPR2025W/MAI/papers/Ignatov_Quantized_Image_Super-Resolution_on_Mobile_NPUs_Mobile_AI_2025_Challenge_CVPRW_2025_paper.pdf)
+  * 공동 저자(team: Koreatech) - [*Quantized Image Super-Resolution on Mobile Npus, Mobile AI 2025 Challenge: Report*](https://openaccess.thecvf.com/content/CVPR2025W/MAI/papers/Ignatov_Quantized_Image_Super-Resolution_on_Mobile_NPUs_Mobile_AI_2025_Challenge_CVPRW_2025_paper.pdf)
 
 ---
 
